@@ -1,0 +1,15 @@
+trigger:
+  - main  # Rama donde quieres que se ejecute el pipeline
+
+pool:
+  name: 'alejoreal'  # Cambia por el nombre real de tu pool
+
+steps:
+  - task: Maven@3
+    inputs:
+      mavenPomFile: 'pom.xml'
+      mavenOptions: '-Xmx1024m'
+      javaHomeOption: 'JDKVersion'
+      jdkVersionOption: '1.17'
+      jdkArchitectureOption: 'x64'
+      goals: 'clean verify'
