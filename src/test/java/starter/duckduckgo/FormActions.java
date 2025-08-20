@@ -13,7 +13,7 @@ public class FormActions extends UIInteractions {
                          String carrera, String fechaInscripcion) {
 
         // Ir directo al formulario (desde resultados de búsqueda)
-        openUrl("https://formulario-re.infinityfreeapp.com/Formulario/");
+        /*openUrl("https://formulario-re.infinityfreeapp.com/Formulario/");*/
 
         $(By.id("name")).sendKeys(nombre);
         $(By.id("Cedula")).sendKeys(cedula);
