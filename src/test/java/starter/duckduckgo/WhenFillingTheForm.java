@@ -29,7 +29,7 @@ class WhenFillingTheForm {
 
         // 3. Llenar y enviar el formulario
         form.fillForm(
-                "sebastian chatyepete ",
+                "sebastian chat ",
                 "101007789",
                 "3003212345",
                 "Alan@gmail.com",
