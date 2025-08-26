@@ -29,15 +29,15 @@ class WhenFillingTheForm {
 
         // 3. Llenar y enviar el formulario
         form.fillForm(
-                "Vaquero frifire ",
-                "1010101010",
-                "3003054821",
-                "papisoytuvaquero@example.com",
-                "2002-03-15",
-                "Peru",
-                "Lima",
+                "sebastian chatyepete ",
+                "101007789",
+                "3003212345",
+                "Alan@gmail.com",
+                "2005-03-15",
+                "colombia",
+                "Bogota",
                 "ingenieria_sistemas",
-                "2025-08-12"
+                "2010-08-12"
         );
 
         //esperar para ver la alerta antes de que Serenity cierre el navegador
