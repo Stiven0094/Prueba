@@ -1,17 +1,19 @@
-trigger:
-  branches:
-    include:
-      - main  # Rama donde quieres que se ejecute el pipeline
+trigger: none
+
+resources:
+  pipelines:
+    - pipeline: Formulario
+      source: Formulario   # nombre del pipeline en DevOps que corre en formulario
+      trigger:
+        branches:
+          - main
 
 pool:
-  name: 'alejoreal'  # Cambia por el nombre real de tu pool
+  name: 'alejoreal'
 
 steps:
   - task: Maven@3
     inputs:
       mavenPomFile: 'pom.xml'
-      mavenOptions: '-Xmx1024m'
-      javaHomeOption: 'JDKVersion'
-      jdkVersionOption: '17'
-      jdkArchitectureOption: 'x64'
       goals: 'clean verify'
+
