@@ -8,6 +8,6 @@ public class NavigateActions extends UIInteractions {
 
     @Step("Ir a DuckDuckGo")
     public void toTheDuckDuckGoSearchPage() {
-        openUrl("https://formulario-re.infinityfreeapp.com/Formulario/");
+        openUrl("https://universidad.infinityfreeapp.com/formulario/");
     }
 }

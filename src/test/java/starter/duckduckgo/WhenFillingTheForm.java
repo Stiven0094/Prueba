@@ -24,24 +24,26 @@ class WhenFillingTheForm {
 
 
 
-        // 2. Buscar la URL del formulario
-        search.goToUrl("https://formulario-re.infinityfreeapp.com/Formulario/");
 
-        // 3. Llenar y enviar el formulario
+        search.goToUrl("https://universidad.infinityfreeapp.com/formulario/");
+
+
         form.fillForm(
-                "sebastian chat ",
-                "101007789",
-                "3003212345",
-                "Alan@gmail.com",
-                "2005-03-15",
-                "colombia",
-                "Bogota",
-                "ingenieria_sistemas",
-                "2010-08-12"
+                "Juana de arco ",
+                "Ana@gmail.com",
+                "31160988445"
         );
 
-        //esperar para ver la alerta antes de que Serenity cierre el navegador
-        Thread.sleep(1000); // espera 1 segundo
+
+
+
+
+
+
+
+
+
+        Thread.sleep(5000);
 
         Serenity.reportThat("Formulario completado y enviado correctamente",
                 () -> assertThat(true).isTrue()
